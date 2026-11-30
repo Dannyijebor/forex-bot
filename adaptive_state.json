@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-30T14:31:17.256517+00:00",
-  "n_labeled": 13855,
+  "updated_utc": "2026-11-30T14:33:25.120860+00:00",
+  "n_labeled": 13857,
   "calibration": {
     "EURUSD": [
       {
@@ -12,24 +12,24 @@
       },
       {
         "lo": 0.813,
-        "hi": 0.833,
-        "n": 824,
-        "win_rate": 0.597,
-        "avg_pips": 6.52
+        "hi": 0.834,
+        "n": 831,
+        "win_rate": 0.594,
+        "avg_pips": 6.44
       },
       {
         "lo": 0.834,
         "hi": 0.849,
-        "n": 827,
-        "win_rate": 0.453,
-        "avg_pips": 3.13
+        "n": 820,
+        "win_rate": 0.455,
+        "avg_pips": 3.18
       },
       {
         "lo": 0.849,
         "hi": 0.871,
-        "n": 823,
-        "win_rate": 0.429,
-        "avg_pips": 2.71
+        "n": 825,
+        "win_rate": 0.43,
+        "avg_pips": 2.8
       },
       {
         "lo": 0.871,
@@ -117,16 +117,16 @@
   "bandit": {
     "EURUSD|normal": {
       "weight": 1.098,
-      "n": 3125,
+      "n": 3126,
       "win_rate": 0.507,
-      "avg_pips": 4.91,
+      "avg_pips": 4.92,
       "reason": "positive_ev"
     },
     "EURUSD|quiet": {
-      "weight": 0.932,
-      "n": 139,
-      "win_rate": 0.381,
-      "avg_pips": -3.38,
+      "weight": 0.939,
+      "n": 140,
+      "win_rate": 0.386,
+      "avg_pips": -3.07,
       "reason": "negative_ev"
     },
     "EURUSD|trending": {
@@ -203,8 +203,8 @@
   "optimal_thresholds": {
     "EURUSD": {
       "threshold": 0.78,
-      "ev_pips": 4.75,
-      "n_passing": 3611
+      "ev_pips": 4.77,
+      "n_passing": 3613
     },
     "GBPUSD": {
       "threshold": 0.64,
