@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-03T10:01:30.797806+00:00",
-  "n_labeled": 13937,
+  "updated_utc": "2026-12-03T10:03:19.769249+00:00",
+  "n_labeled": 13938,
   "calibration": {
     "EURUSD": [
       {
@@ -80,9 +80,9 @@
       {
         "lo": 0.354,
         "hi": 0.763,
-        "n": 1004,
-        "win_rate": 0.377,
-        "avg_pips": -0.38
+        "n": 1005,
+        "win_rate": 0.378,
+        "avg_pips": -0.32
       },
       {
         "lo": 0.763,
@@ -187,9 +187,9 @@
     },
     "USDJPY|trending": {
       "weight": 1.0,
-      "n": 117,
-      "win_rate": 0.462,
-      "avg_pips": -0.09,
+      "n": 118,
+      "win_rate": 0.466,
+      "avg_pips": 0.41,
       "reason": "neutral"
     },
     "USDJPY|volatile": {
