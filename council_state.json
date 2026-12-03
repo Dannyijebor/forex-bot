@@ -8,13 +8,41 @@
     },
     "challengers": [
         {
+            "id": "council_mutation_1796128039_1",
+            "birth": "2026-12-01T12:27:19.836098+00:00",
+            "dna": {
+                "thresh": 0.62,
+                "flip_buy": 1
+            },
+            "sim_pnl": 1678.14
+        },
+        {
+            "id": "council_mutation_1796128039_2",
+            "birth": "2026-12-01T12:27:19.836102+00:00",
+            "dna": {
+                "thresh": 0.64,
+                "flip_buy": 0
+            },
+            "sim_pnl": 1678.14
+        },
+        {
+            "id": "council_block_hour_1796128039_0",
+            "birth": "2026-12-01T12:27:19.836084+00:00",
+            "dna": {
+                "thresh": 0.65,
+                "flip_buy": 1,
+                "block_hour": 4
+            },
+            "sim_pnl": 1373.14
+        },
+        {
             "id": "council_mutation_1795823289_11",
             "birth": "2026-11-27T23:48:09.851566+00:00",
             "dna": {
                 "thresh": 0.82,
                 "flip_buy": 1
             },
-            "sim_pnl": 60.0
+            "sim_pnl": 295.0
         },
         {
             "id": "council_mutation_1795823289_12",
@@ -23,7 +51,7 @@
                 "thresh": 0.84,
                 "flip_buy": 0
             },
-            "sim_pnl": 45.0
+            "sim_pnl": 140.0
         },
         {
             "id": "council_mutation_1795823289_10",
@@ -32,7 +60,7 @@
                 "thresh": 0.8,
                 "flip_buy": 0
             },
-            "sim_pnl": 10.0
+            "sim_pnl": 20.0
         },
         {
             "id": "council_mutation_1795547353_14",
@@ -71,8 +99,26 @@
             "sim_pnl": 0
         },
         {
-            "id": "council_block_hour_1796128039_0",
-            "birth": "2026-12-01T12:27:19.836084+00:00",
+            "id": "overseer_breed_1796319342_0",
+            "birth": "2026-12-03T17:35:42.686856+00:00",
+            "dna": {
+                "thresh": 0.62,
+                "flip_buy": 1
+            },
+            "sim_pnl": 0.0
+        },
+        {
+            "id": "overseer_breed_1796319342_1",
+            "birth": "2026-12-03T17:35:42.686873+00:00",
+            "dna": {
+                "thresh": 0.64,
+                "flip_buy": 0
+            },
+            "sim_pnl": 0.0
+        },
+        {
+            "id": "overseer_breed_1796319342_2",
+            "birth": "2026-12-03T17:35:42.686875+00:00",
             "dna": {
                 "thresh": 0.65,
                 "flip_buy": 1,
@@ -81,26 +127,8 @@
             "sim_pnl": 0.0
         },
         {
-            "id": "council_mutation_1796128039_1",
-            "birth": "2026-12-01T12:27:19.836098+00:00",
-            "dna": {
-                "thresh": 0.62,
-                "flip_buy": 1
-            },
-            "sim_pnl": 0.0
-        },
-        {
-            "id": "council_mutation_1796128039_2",
-            "birth": "2026-12-01T12:27:19.836102+00:00",
-            "dna": {
-                "thresh": 0.64,
-                "flip_buy": 0
-            },
-            "sim_pnl": 0.0
-        },
-        {
-            "id": "overseer_breed_1796128039_0",
-            "birth": "2026-12-01T12:27:19.856503+00:00",
+            "id": "overseer_breed_1796319342_3",
+            "birth": "2026-12-03T17:35:42.686877+00:00",
             "dna": {
                 "thresh": 0.82,
                 "flip_buy": 1
@@ -108,8 +136,8 @@
             "sim_pnl": 0.0
         },
         {
-            "id": "overseer_breed_1796128039_1",
-            "birth": "2026-12-01T12:27:19.856509+00:00",
+            "id": "overseer_breed_1796319342_4",
+            "birth": "2026-12-03T17:35:42.686878+00:00",
             "dna": {
                 "thresh": 0.84,
                 "flip_buy": 0
@@ -117,8 +145,8 @@
             "sim_pnl": 0.0
         },
         {
-            "id": "overseer_breed_1796128039_2",
-            "birth": "2026-12-01T12:27:19.856511+00:00",
+            "id": "overseer_breed_1796319342_5",
+            "birth": "2026-12-03T17:35:42.686880+00:00",
             "dna": {
                 "thresh": 0.8,
                 "flip_buy": 0
@@ -126,8 +154,8 @@
             "sim_pnl": 0.0
         },
         {
-            "id": "overseer_breed_1796128039_3",
-            "birth": "2026-12-01T12:27:19.856513+00:00",
+            "id": "overseer_breed_1796319342_6",
+            "birth": "2026-12-03T17:35:42.686881+00:00",
             "dna": {
                 "thresh": 0.88,
                 "flip_buy": 0
@@ -135,8 +163,8 @@
             "sim_pnl": 0.0
         },
         {
-            "id": "overseer_breed_1796128039_4",
-            "birth": "2026-12-01T12:27:19.856514+00:00",
+            "id": "overseer_breed_1796319342_7",
+            "birth": "2026-12-03T17:35:42.686882+00:00",
             "dna": {
                 "thresh": 0.8999999999999999,
                 "flip_buy": 1
@@ -144,8 +172,8 @@
             "sim_pnl": 0.0
         },
         {
-            "id": "overseer_breed_1796128039_5",
-            "birth": "2026-12-01T12:27:19.856516+00:00",
+            "id": "overseer_breed_1796319342_8",
+            "birth": "2026-12-03T17:35:42.686884+00:00",
             "dna": {
                 "thresh": 0.9199999999999999,
                 "flip_buy": 0
@@ -153,39 +181,11 @@
             "sim_pnl": 0.0
         },
         {
-            "id": "overseer_breed_1796128039_6",
-            "birth": "2026-12-01T12:27:19.856517+00:00",
+            "id": "overseer_breed_1796319342_9",
+            "birth": "2026-12-03T17:35:42.686885+00:00",
             "dna": {
                 "thresh": 0.94,
                 "flip_buy": 1
-            },
-            "sim_pnl": 0.0
-        },
-        {
-            "id": "overseer_breed_1796128039_7",
-            "birth": "2026-12-01T12:27:19.856518+00:00",
-            "dna": {
-                "thresh": 0.65,
-                "flip_buy": 1,
-                "block_hour": 4
-            },
-            "sim_pnl": 0.0
-        },
-        {
-            "id": "overseer_breed_1796128039_8",
-            "birth": "2026-12-01T12:27:19.856520+00:00",
-            "dna": {
-                "thresh": 0.62,
-                "flip_buy": 1
-            },
-            "sim_pnl": 0.0
-        },
-        {
-            "id": "overseer_breed_1796128039_9",
-            "birth": "2026-12-01T12:27:19.856521+00:00",
-            "dna": {
-                "thresh": 0.64,
-                "flip_buy": 0
             },
             "sim_pnl": 0.0
         }
