@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-16T08:09:07.757847+00:00",
-  "n_labeled": 14114,
+  "updated_utc": "2026-12-16T08:11:24.292387+00:00",
+  "n_labeled": 14122,
   "calibration": {
     "EURUSD": [
       {
@@ -43,9 +43,9 @@
       {
         "lo": 0.309,
         "hi": 0.746,
-        "n": 997,
+        "n": 998,
         "win_rate": 0.556,
-        "avg_pips": 5.51
+        "avg_pips": 5.54
       },
       {
         "lo": 0.746,
@@ -64,16 +64,16 @@
       {
         "lo": 0.791,
         "hi": 0.81,
-        "n": 984,
-        "win_rate": 0.391,
-        "avg_pips": 2.33
+        "n": 988,
+        "win_rate": 0.394,
+        "avg_pips": 2.48
       },
       {
         "lo": 0.81,
         "hi": 0.983,
-        "n": 985,
-        "win_rate": 0.497,
-        "avg_pips": 6.9
+        "n": 986,
+        "win_rate": 0.498,
+        "avg_pips": 6.93
       }
     ],
     "USDJPY": [
@@ -87,9 +87,9 @@
       {
         "lo": 0.763,
         "hi": 0.78,
-        "n": 1006,
+        "n": 1008,
         "win_rate": 0.581,
-        "avg_pips": 4.95
+        "avg_pips": 5.02
       },
       {
         "lo": 0.78,
@@ -158,10 +158,10 @@
       "reason": "positive_ev"
     },
     "GBPUSD|trending": {
-      "weight": 1.24,
-      "n": 269,
-      "win_rate": 0.599,
-      "avg_pips": 11.99,
+      "weight": 1.252,
+      "n": 275,
+      "win_rate": 0.607,
+      "avg_pips": 12.61,
       "reason": "positive_ev"
     },
     "GBPUSD|volatile": {
@@ -172,10 +172,10 @@
       "reason": "positive_ev"
     },
     "USDJPY|normal": {
-      "weight": 1.063,
-      "n": 3946,
+      "weight": 1.064,
+      "n": 3948,
       "win_rate": 0.498,
-      "avg_pips": 3.17,
+      "avg_pips": 3.19,
       "reason": "positive_ev"
     },
     "USDJPY|quiet": {
@@ -208,13 +208,13 @@
     },
     "GBPUSD": {
       "threshold": 0.64,
-      "ev_pips": 5.79,
-      "n_passing": 4736
+      "ev_pips": 5.83,
+      "n_passing": 4742
     },
     "USDJPY": {
       "threshold": 0.76,
-      "ev_pips": 3.71,
-      "n_passing": 4131
+      "ev_pips": 3.73,
+      "n_passing": 4133
     }
   },
   "meta_model_trained": true
