@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-17T23:59:15.130142+00:00",
-  "n_labeled": 14146,
+  "updated_utc": "2026-12-18T00:01:29.470056+00:00",
+  "n_labeled": 14147,
   "calibration": {
     "EURUSD": [
       {
@@ -43,9 +43,9 @@
       {
         "lo": 0.309,
         "hi": 0.745,
-        "n": 996,
+        "n": 997,
         "win_rate": 0.549,
-        "avg_pips": 5.17
+        "avg_pips": 5.14
       },
       {
         "lo": 0.745,
@@ -145,9 +145,9 @@
     },
     "GBPUSD|normal": {
       "weight": 1.097,
-      "n": 3986,
+      "n": 3987,
       "win_rate": 0.505,
-      "avg_pips": 4.85,
+      "avg_pips": 4.84,
       "reason": "positive_ev"
     },
     "GBPUSD|quiet": {
@@ -208,8 +208,8 @@
     },
     "GBPUSD": {
       "threshold": 0.64,
-      "ev_pips": 5.81,
-      "n_passing": 4756
+      "ev_pips": 5.8,
+      "n_passing": 4757
     },
     "USDJPY": {
       "threshold": 0.76,
