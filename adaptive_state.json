@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-22T10:07:19.328122+00:00",
-  "n_labeled": 14152,
+  "updated_utc": "2026-12-22T10:09:16.168455+00:00",
+  "n_labeled": 14156,
   "calibration": {
     "EURUSD": [
       {
@@ -43,37 +43,37 @@
       {
         "lo": 0.309,
         "hi": 0.745,
-        "n": 995,
-        "win_rate": 0.545,
-        "avg_pips": 5.0
+        "n": 996,
+        "win_rate": 0.544,
+        "avg_pips": 4.97
       },
       {
         "lo": 0.745,
         "hi": 0.769,
         "n": 992,
-        "win_rate": 0.6,
-        "avg_pips": 7.2
+        "win_rate": 0.598,
+        "avg_pips": 7.12
       },
       {
         "lo": 0.769,
         "hi": 0.791,
-        "n": 995,
+        "n": 998,
         "win_rate": 0.547,
-        "avg_pips": 5.83
+        "avg_pips": 5.82
       },
       {
         "lo": 0.791,
         "hi": 0.81,
-        "n": 998,
-        "win_rate": 0.394,
-        "avg_pips": 2.4
+        "n": 990,
+        "win_rate": 0.392,
+        "avg_pips": 2.34
       },
       {
         "lo": 0.81,
         "hi": 0.983,
-        "n": 986,
-        "win_rate": 0.498,
-        "avg_pips": 6.93
+        "n": 994,
+        "win_rate": 0.499,
+        "avg_pips": 6.95
       }
     ],
     "USDJPY": [
@@ -151,10 +151,10 @@
       "reason": "positive_ev"
     },
     "GBPUSD|quiet": {
-      "weight": 1.355,
-      "n": 68,
-      "win_rate": 0.618,
-      "avg_pips": 17.77,
+      "weight": 1.308,
+      "n": 72,
+      "win_rate": 0.583,
+      "avg_pips": 15.4,
       "reason": "positive_ev"
     },
     "GBPUSD|trending": {
@@ -208,8 +208,8 @@
     },
     "GBPUSD": {
       "threshold": 0.64,
-      "ev_pips": 5.79,
-      "n_passing": 4760
+      "ev_pips": 5.76,
+      "n_passing": 4764
     },
     "USDJPY": {
       "threshold": 0.76,
