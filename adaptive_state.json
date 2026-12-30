@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-30T04:47:21.360530+00:00",
-  "n_labeled": 14248,
+  "updated_utc": "2026-12-30T04:49:18.555881+00:00",
+  "n_labeled": 14249,
   "calibration": {
     "EURUSD": [
       {
@@ -101,9 +101,9 @@
       {
         "lo": 0.797,
         "hi": 0.817,
-        "n": 1006,
+        "n": 1007,
         "win_rate": 0.531,
-        "avg_pips": 5.2
+        "avg_pips": 5.24
       },
       {
         "lo": 0.817,
@@ -173,9 +173,9 @@
     },
     "USDJPY|normal": {
       "weight": 1.064,
-      "n": 3948,
+      "n": 3949,
       "win_rate": 0.498,
-      "avg_pips": 3.19,
+      "avg_pips": 3.2,
       "reason": "positive_ev"
     },
     "USDJPY|quiet": {
@@ -214,7 +214,7 @@
     "USDJPY": {
       "threshold": 0.76,
       "ev_pips": 3.71,
-      "n_passing": 4136
+      "n_passing": 4137
     }
   },
   "meta_model_trained": true
