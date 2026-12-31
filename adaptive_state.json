@@ -1,42 +1,42 @@
 {
-  "updated_utc": "2026-12-31T08:03:17.247353+00:00",
-  "n_labeled": 14249,
+  "updated_utc": "2026-12-31T08:05:24.219696+00:00",
+  "n_labeled": 14268,
   "calibration": {
     "EURUSD": [
       {
         "lo": 0.301,
         "hi": 0.814,
-        "n": 840,
-        "win_rate": 0.413,
-        "avg_pips": 1.57
+        "n": 845,
+        "win_rate": 0.415,
+        "avg_pips": 1.62
       },
       {
         "lo": 0.814,
         "hi": 0.834,
         "n": 842,
-        "win_rate": 0.587,
-        "avg_pips": 6.21
+        "win_rate": 0.586,
+        "avg_pips": 6.16
       },
       {
         "lo": 0.834,
         "hi": 0.85,
-        "n": 834,
-        "win_rate": 0.446,
-        "avg_pips": 2.77
+        "n": 839,
+        "win_rate": 0.445,
+        "avg_pips": 2.81
       },
       {
         "lo": 0.85,
-        "hi": 0.871,
-        "n": 838,
-        "win_rate": 0.426,
-        "avg_pips": 2.36
+        "hi": 0.87,
+        "n": 842,
+        "win_rate": 0.438,
+        "avg_pips": 3.12
       },
       {
         "lo": 0.871,
         "hi": 0.992,
-        "n": 838,
+        "n": 842,
         "win_rate": 0.513,
-        "avg_pips": 5.96
+        "avg_pips": 5.94
       }
     ],
     "GBPUSD": [
@@ -50,16 +50,16 @@
       {
         "lo": 0.745,
         "hi": 0.769,
-        "n": 1008,
-        "win_rate": 0.591,
-        "avg_pips": 6.83
+        "n": 1005,
+        "win_rate": 0.592,
+        "avg_pips": 6.88
       },
       {
         "lo": 0.769,
         "hi": 0.791,
-        "n": 1008,
-        "win_rate": 0.546,
-        "avg_pips": 5.71
+        "n": 1012,
+        "win_rate": 0.545,
+        "avg_pips": 5.7
       },
       {
         "lo": 0.791,
@@ -130,10 +130,10 @@
       "reason": "negative_ev"
     },
     "EURUSD|trending": {
-      "weight": 1.081,
-      "n": 256,
-      "win_rate": 0.461,
-      "avg_pips": 4.04,
+      "weight": 1.128,
+      "n": 274,
+      "win_rate": 0.496,
+      "avg_pips": 6.41,
       "reason": "positive_ev"
     },
     "EURUSD|volatile": {
@@ -158,10 +158,10 @@
       "reason": "positive_ev"
     },
     "GBPUSD|trending": {
-      "weight": 1.219,
-      "n": 293,
-      "win_rate": 0.58,
-      "avg_pips": 10.96,
+      "weight": 1.221,
+      "n": 294,
+      "win_rate": 0.582,
+      "avg_pips": 11.06,
       "reason": "positive_ev"
     },
     "GBPUSD|volatile": {
@@ -203,13 +203,13 @@
   "optimal_thresholds": {
     "EURUSD": {
       "threshold": 0.78,
-      "ev_pips": 4.49,
-      "n_passing": 3681
+      "ev_pips": 4.66,
+      "n_passing": 3699
     },
     "GBPUSD": {
       "threshold": 0.64,
-      "ev_pips": 5.48,
-      "n_passing": 4826
+      "ev_pips": 5.49,
+      "n_passing": 4827
     },
     "USDJPY": {
       "threshold": 0.76,
